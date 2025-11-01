@@ -1,0 +1,115 @@
+body {
+  background-color: #121417;
+  color: #fff;
+  font-family: "Overpass", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.app {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background-color: #1f2630;
+  border-radius: 20px;
+  padding: 30px;
+  max-width: 320px;
+  text-align: left;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+}
+
+.star {
+  background-color: #262f38;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: orange;
+  font-size: 20px;
+}
+
+.text {
+  color: #959eac;
+  font-size: 14px;
+  margin: 10px 0 20px;
+}
+
+.rating-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.circle {
+  background-color: #262f38;
+  border: none;
+  color: #959eac;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.circle:hover {
+  background-color: orange;
+  color: white;
+}
+
+.circle.active {
+  background-color: #7c8798;
+  color: white;
+}
+
+.submit {
+  background-color: orange;
+  border: none;
+  color: white;
+  width: 100%;
+  padding: 12px;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  letter-spacing: 1px;
+}
+
+.submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.center {
+  text-align: center;
+}
+
+.thank-img {
+  width: 100px;
+  margin-bottom: 20px;
+}
+
+.selected {
+  background-color: #262f38;
+  color: orange;
+  border-radius: 20px;
+  padding: 5px 10px;
+  font-size: 14px;
+  margin-bottom: 20px;
+  display: inline-block;
+}
+
+@media (max-width: 480px) {
+  .card {
+    width: 85%;
+    padding: 25px;
+  }
+}
